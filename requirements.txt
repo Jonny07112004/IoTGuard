@@ -1,0 +1,11 @@
+PySide6
+scapy
+netifaces
+requests
+scikit-learn
+pandas
+reportlab
+pytest
+zeroconf
+python-nmap
+matplotlib
